@@ -12,7 +12,7 @@
 <link rel="preload" as="image" href="images/hero-rainbow-desktop.jpg" media="(min-width:761px)" fetchpriority="high">
 <link rel="preload" as="image" href="images/hero-rainbow-phone.jpg" media="(max-width:760px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Karla:wght@400;500;700&family=Style+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;700&family=Style+Script&display=swap" rel="stylesheet">
 <style>
 :root{--cream:#f7f3ea;--paper:#fbf9f3;--ink:#22301f;--ink-soft:#4c5a48;--pine:#33523a;--moss:#536948;--line:#ddd5c2}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Karla,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
@@ -25,20 +25,21 @@ nav .links{display:flex;align-items:center;gap:24px}nav .links>a,nav .vendor-lin
 .submenu[hidden]{display:none}.submenu a{display:flex;align-items:center;min-height:44px;padding:8px 18px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;text-decoration:none;color:var(--ink)}
 .submenu a:hover{background:var(--cream)}section,.vgroup,#dues-mail{scroll-margin-top:24px}
 .hero{position:relative;height:442px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:url("images/hero-rainbow-desktop.jpg") center 62%/cover no-repeat;color:var(--cream);text-align:center;padding:64px 20px 28px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(18,26,16,.34),rgba(18,26,16,.08) 48%,rgba(18,26,16,.42))}
-.hero>*{position:relative}.hero-script{font-family:'Style Script',cursive;font-weight:400;color:var(--cream);transform:rotate(-8deg);line-height:.86;filter:drop-shadow(0 2px 12px rgba(0,0,0,.42));display:inline-block;text-align:left}
-.hero-script .hs1{display:block;font-size:clamp(82px,11vw,132px)}.hero-script .hs2{display:block;font-size:clamp(62px,8.5vw,100px);margin-left:1.55em;margin-top:.02em}
-.hero .where{margin-top:18px;font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:700;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 62% 72% at 50% 54%,rgba(24,30,20,.40),rgba(24,30,20,.18) 58%,rgba(24,30,20,0) 78%),linear-gradient(rgba(18,26,16,.30),rgba(18,26,16,.04) 42%,rgba(18,26,16,.38))}
+.hero>*{position:relative}.hero-script{font-family:'Style Script',cursive;font-weight:400;color:var(--cream);transform:translateX(-16px) rotate(-8deg);line-height:.84;filter:drop-shadow(0 2px 10px rgba(20,26,16,.38));display:inline-block;text-align:left}
+.hero-script .hs1{display:block;font-size:clamp(74px,9.9vw,119px)}.hero-script .hs2{display:block;font-size:clamp(56px,7.6vw,90px);margin-left:1.46em;margin-top:-.06em}
+.hero .where{margin-top:16px;text-indent:.36em;font-size:12px;letter-spacing:.36em;text-transform:uppercase;font-weight:700;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.hero .descriptor{margin-top:10px;font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:18.5px;letter-spacing:.015em;color:#fdfaf2;text-shadow:0 1px 10px rgba(18,26,16,.65),0 0 22px rgba(18,26,16,.35);max-width:560px}
 section{max-width:1060px;margin:0 auto;padding:64px 20px 10px}section#vendors{padding-top:30px}
 section h2{font-family:Fraunces,serif;font-weight:500;font-size:38px;line-height:1.15;margin:6px 0 8px}
 section .intro{color:var(--ink-soft);max-width:680px}
 .search{margin-top:20px;max-width:680px}.search label{display:block;font-weight:700;margin-bottom:6px}
-.search-row{display:flex;gap:10px}.search input{flex:1;min-width:0;min-height:50px;border:1px solid #b9b09a;background:white;color:var(--ink);font:inherit;font-size:17px;padding:10px 14px;border-radius:3px}
+.search-row{display:flex;gap:10px}.search input{flex:1;min-width:0;min-height:50px;border:1px solid #b9b09a;background:white;color:var(--ink);font:inherit;font-size:17px;padding:10px 16px;border-radius:10px}
 .search button,.text-btn{min-height:44px;border:1px solid var(--pine);background:var(--paper);color:var(--pine);font:inherit;font-weight:700;padding:8px 18px;border-radius:999px;cursor:pointer}
-.result-count{font-size:14px;color:var(--ink-soft);margin-top:8px;min-height:22px}
+.result-count{font-size:14px;color:var(--ink-soft);margin-top:6px;min-height:20px}
 .no-matches{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 4px;margin-top:28px}.no-matches p{margin-bottom:14px}
 [hidden]{display:none!important}
-.vgroup{margin-top:36px}.glabel{font-size:13.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#536948;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.vgroup{margin-top:36px}#vendors .vgroup:first-of-type{margin-top:22px}.glabel{font-size:13.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#536948;border-bottom:1px solid var(--ink);padding-bottom:8px}
 .vrow{display:grid;grid-template-columns:340px 1fr auto;gap:18px;align-items:center;padding:8px 6px;border-bottom:1px solid var(--line);min-height:64px}
 .vrow:hover{background:var(--cream)}.vname{font-family:Fraunces,serif;font-size:20px;font-weight:500;line-height:1.25}.vtrade{color:var(--ink-soft);font-size:15px}.vnote{grid-column:1/-1;color:var(--ink-soft);font-size:14px;margin-top:-8px}
 .vlinks{display:flex;gap:18px;align-items:center;font-size:14.5px;white-space:nowrap}.vlinks a{text-decoration:underline;text-decoration-color:var(--moss);text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
@@ -54,10 +55,11 @@ footer a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:c
 @media(max-width:980px) and (min-width:761px){.vrow{grid-template-columns:280px 1fr}.vlinks{grid-column:1/-1}}
 @media(max-width:760px){
  nav{padding:6px 10px;justify-content:center}nav .links{gap:8px}nav .links>a,nav .vendor-link{font-size:11px;letter-spacing:.07em;white-space:nowrap}.menu-btn{min-width:36px}
- .submenu{left:-8px}.hero{height:390px;background-image:url("images/hero-rainbow-phone.jpg");background-position:center 42%;padding-top:70px}
+ .submenu{left:-8px}.hero{height:390px;background-image:url("images/hero-rainbow-phone.jpg");background-position:54% center;padding-top:70px}
  section{padding:54px 18px 8px}section#vendors{padding-top:26px}section h2{font-size:34px}
  .vrow{grid-template-columns:1fr;gap:1px;padding:13px 2px 9px}.vlinks{gap:20px;flex-wrap:wrap}.gallery{columns:2;column-gap:12px}.gallery figure{margin-bottom:12px}
  .search-row{gap:8px}.search button{padding:8px 14px}
+ .hero-script{transform:translateX(-10px) rotate(-8deg)}.hero .descriptor{font-size:16.5px;max-width:320px;margin-top:9px;line-height:1.35}
 }
 @media(max-width:360px){.gallery{columns:1}nav .links{gap:4px}nav .links>a,nav .vendor-link{font-size:10.5px}}
 </style></head><body>
@@ -71,6 +73,7 @@ footer a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:c
 <header class="hero" id="top">
 <h1 class="hero-script"><span class="hs1">Tiffany</span><span class="hs2">Hill</span></h1>
 <p class="where">Norwell, Massachusetts</p>
+<p class="descriptor">Neighborhood resources for the residents of Hillcrest Circle.</p>
 </header>
 <main>
 <section id="vendors" aria-labelledby="vendors-heading">
@@ -78,7 +81,7 @@ footer a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:c
 <p class="intro">Tiffany Hill neighbors shared these contacts for convenience. Listings do not imply an endorsement. Please check references before hiring.</p>
 <div class="search">
 <label for="vendor-search">Find a vendor or service</label>
-<div class="search-row"><input id="vendor-search" type="search" placeholder="Try plumber, gutters or milk delivery" autocomplete="off"><button type="button" id="clear-search">Clear</button></div>
+<div class="search-row"><input id="vendor-search" type="search" placeholder="Try plumber, gutters or milk delivery" autocomplete="off"><button type="button" id="clear-search" hidden>Clear</button></div>
 <p class="result-count" id="result-count" aria-live="polite"></p>
 </div>
 <div class="no-matches" id="no-matches" hidden><p>No matches yet. Try another word or show all vendors.</p><button class="text-btn" type="button" id="show-all">Show all vendors</button></div>
@@ -150,12 +153,13 @@ footer a{color:var(--ink-soft);min-height:44px;display:inline-flex;align-items:c
 <script>
 (function(){
 "use strict";
-var input=document.getElementById('vendor-search'),count=document.getElementById('result-count'),none=document.getElementById('no-matches');
+var input=document.getElementById('vendor-search'),count=document.getElementById('result-count'),none=document.getElementById('no-matches'),clearBtn=document.getElementById('clear-search');
 var rows=[].slice.call(document.querySelectorAll('.vrow')),groups=[].slice.call(document.querySelectorAll('.vgroup'));
 function norm(s){return (s||'').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ')}
 rows.forEach(function(r){r._hay=norm(r.textContent+' '+(r.getAttribute('data-search')||''))});
 function apply(){
  var q=norm(input.value),terms=q?q.split(' '):[],shown=0;
+ clearBtn.hidden=input.value.length===0;
  rows.forEach(function(r){var ok=terms.every(function(t){return r._hay.split(' ').some(function(w){return w===t||(t.length>=3&&w.indexOf(t)===0)||(w.length>=5&&t.indexOf(w)===0)})});r.hidden=!ok;if(ok)shown++});
  groups.forEach(function(g){g.hidden=![].some.call(g.querySelectorAll('.vrow'),function(r){return !r.hidden})});
  none.hidden=shown!==0;
@@ -164,7 +168,7 @@ function apply(){
 }
 function clearSearch(){input.value='';apply()}
 input.addEventListener('input',apply);
-document.getElementById('clear-search').addEventListener('click',function(){clearSearch();input.focus()});
+clearBtn.addEventListener('click',function(){clearSearch();input.focus()});
 document.getElementById('show-all').addEventListener('click',function(){clearSearch();input.focus()});
 var btn=document.getElementById('category-btn'),menu=document.getElementById('category-menu');
 function closeMenu(){menu.hidden=true;btn.setAttribute('aria-expanded','false')}
